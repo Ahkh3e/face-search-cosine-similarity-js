@@ -1,0 +1,26 @@
+{
+  "name": "face-search-cosine-similarity-js",
+  "version": "0.1.0",
+  "description": "Cosine-similarity top-k search over face embeddings with a threshold and a margin rule, for 1:N identification.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "topk": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "face-recognition",
+    "face-search",
+    "1-n-identification",
+    "embeddings",
+    "cosine-similarity",
+    "biometrics",
+    "face-verification"
+  ],
+  "license": "MIT"
+}
